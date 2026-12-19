@@ -119,3 +119,7 @@ print('C99 F2+Leaf pruned:', len(p_res['pruned_edges']), 'kept:', len(p_res['edg
 ## AI Disclosure
 
 AI assistants (large language models) were used extensively throughout this project for research exploration, algorithm ideation, Python and C99 implementation, test and benchmark scripting, figure generation, and technical writing. The human author directed the project and verified the executable tests and benchmarks, but has **not** performed an exhaustive line-by-line human audit of all generated code or claims. This repository is provided **"AS IS"**, without warranty or liability of any kind, under the [Apache License 2.0](LICENSE).
+
+## Zenodo DOI
+DOI: 10.5281/zenodo.25401986
+https://zenodo.org/records/25401986
