@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+csrc/*.so
+*.egg-info/
+dist/
+build/
+reviews/
+.venv/
+benchmarks/.cache/
+benchmarks/history.jsonl
+scripts/

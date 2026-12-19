@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "mstLeaf: MST-Leaf Pruning, Grafting & Lightweight-Rotation Candidate Graphs with Nagamochi-Ibaraki F_k Connectivity"
+message: "If you use this software or benchmark suite, please cite it as below."
+type: software
+authors:
+  - family-names: "Davis"
+    given-names: "Brian"
+version: "0.1.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/sketchbook22/mstLeaf"
+license: Apache-2.0
+keywords:
+  - traveling-salesman-problem
+  - minimum-spanning-tree
+  - candidate-sets
+  - nagamochi-ibaraki
+  - graph-sparsification
+  - mst-bottleneck
